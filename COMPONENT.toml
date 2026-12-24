@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-archpath"
+tier = 3
+stability = "beta"
+language = "rust"
+description = "archpath-compatible tla/Bazaar archive-name helper (devscripts)"
+license = "GPL-3.0-or-later"
+upstream = []
+
+[contract]
+provides = ["archpath", "sigmaos-archpath"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "none"
