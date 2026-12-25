@@ -11,7 +11,7 @@ Use this skill whenever modifying `SigmaOS-archpath` code, manifests, tests, or 
 
 - **Component:** `SigmaOS-archpath` · **Version:** `0.1.0` · **Category:** `system` · **Maturity:** `Implemented`
 - **Primary Language:** `Rust` · **Source Files:** 2 (166 non-empty LOC) · **Dedicated Test Files:** 1
-- **Rust Safety Guard (`#![forbid(unsafe_code)]`):** Missing — enforce in crate root
+- **Rust Safety Guard (`#![forbid(unsafe_code)]`):** Enforced at crate root.
 - **Provides:** `archpath`, `sigmaos-archpath`
 - **Depends On:** None declared
 - **Test Evidence:** cargo test
@@ -42,7 +42,6 @@ Use this skill whenever modifying `SigmaOS-archpath` code, manifests, tests, or 
 
 - [ ] Ensure `tests/` CLI integration tests cover `--help`, invalid flags, and edge cases.
 - [ ] Keep `README.md`, `STATUS.md`, and `wiki/` aligned with implemented flags only.
-- [ ] Add `#![forbid(unsafe_code)]` to crate root (`src/lib.rs` / `src/main.rs`).
 
 ## 5. Mandatory Verification Gate
 

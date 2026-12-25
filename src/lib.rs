@@ -2,6 +2,8 @@
 //! of the devscripts shell script, including `set -e` exit propagation
 //! and bash command-not-found diagnostics with source line numbers.
 
+#![forbid(unsafe_code)]
+
 use std::env;
 use std::ffi::OsString;
 use std::io::{self, Write};
