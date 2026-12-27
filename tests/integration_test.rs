@@ -107,10 +107,7 @@ fn test_tla_fallback_when_no_baz() {
 
     // Assert
     assert_eq!(rc, 0);
-    assert_eq!(
-        out,
-        "TLA---arch/TLA---category--feat--TLA---vsn\n"
-    );
+    assert_eq!(out, "TLA---arch/TLA---category--feat--TLA---vsn\n");
 }
 
 #[test]
