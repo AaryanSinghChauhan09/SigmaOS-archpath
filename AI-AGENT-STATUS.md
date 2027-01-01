@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-archpath
 - **Description:** archpath-compatible tla/Bazaar archive-name helper (devscripts)
-- **Implementation:** Rust — 3 source file(s), ~318 LOC + 1 shell script(s), ~78 LOC
+- **Implementation:** Rust — 3 source file(s), ~317 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
-- **Tests:** `tests/` present · **CI workflows:** 0
-- **Last commit:** skills: add Pop!_OS and Bodhi Linux parity benchmarks (2026-12-24)
-- **Working tree:** 6 uncommitted change(s)
+- **Tests:** `tests/` present · **CI workflows:** 1
+- **Last commit:** docs: add Repository Skill pointers (maintenance + parity trio) (2027-01-01)
+- **Working tree:** clean
 
 ## Connection status
 
