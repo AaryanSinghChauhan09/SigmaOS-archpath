@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [archpath_Wiki](archpath_Wiki.md) — SigmaOS-archpath Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-archpath — Development Plan
 
 ## Fleet
 
