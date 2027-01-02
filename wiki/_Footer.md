@@ -1,0 +1,1 @@
+**SigmaOS-archpath** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-archpath) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-archpath/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
